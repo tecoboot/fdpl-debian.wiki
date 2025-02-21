@@ -9,7 +9,7 @@ Alix has an AMD Geode CPU, which does't support i686 instruction set. Debian sto
 
 
 ### What is minimim disk size?
-FDBL Debian should run well on a 4GB disk
+FDBL Debian should run well on a 4GB disk.
 
 ### What systems are supported?
 There is no support for FDBL Debian :-).
